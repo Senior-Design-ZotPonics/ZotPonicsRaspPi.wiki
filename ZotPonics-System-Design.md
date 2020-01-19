@@ -1,1 +1,1 @@
-![software_diagram](wiki_content/software_diagram.png|width=100)
+![software_diagram](wiki_content/software_diagram.png)

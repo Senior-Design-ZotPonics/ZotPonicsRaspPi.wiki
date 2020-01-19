@@ -14,7 +14,7 @@ Calling `[domain name]/recentsensordata` will return:
     ]
 ```
 
-#PUT Request
+# PUT Request
 Post request can be called on `[domain name]/userControlGrowth` and the json object must be in the following format:
 ```
 {"controlfactors": [{"timestamp":timestamp, "lightstart":lightstart, "lightend":lightend, "humidity":humidity, "temp":temp, "waterfreq":waterfreq, "nutrientratio":nutrientratio, "baselevel":baselevel}]}

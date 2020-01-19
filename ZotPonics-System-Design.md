@@ -1,1 +1,1 @@
-![](https://github.com/Senior-Design-ZotPonics/ZotPonicsRaspPi/blob/master/wiki_content/software_diagram.png|width=100)
+![](wiki_content/software_diagram.png|width=100)

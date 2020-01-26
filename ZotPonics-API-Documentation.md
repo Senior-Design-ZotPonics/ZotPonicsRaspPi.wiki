@@ -30,3 +30,7 @@ Post request can be called on `[domain name]/userControlGrowth` and the json obj
     }]
 }
 ```
+
+# Database
+*Below is the implementation of our SQL database*
+![database_relation](https://github.com/Senior-Design-ZotPonics/ZotPonicsRaspPi/blob/master/wiki_content/database_relation.png) 

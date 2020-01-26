@@ -1,3 +1,13 @@
+# Setup
+First, make sure that you set up python flask as seen in the [README file](https://github.com/Senior-Design-ZotPonics/ZotPonicsRaspPi/blob/master/README.md#set-up)
+
+Then in the terminal, run the `ZotPonics_api.py` file: `python ZotPonics_api.py` or in the Debian environment `python3 ZotPonics_api.py`
+
+Your terminal should look something like this:
+![run_screenshot](https://github.com/Senior-Design-ZotPonics/ZotPonicsRaspPi/blob/master/wiki_content/flask_api_run.png)
+
+Your domain name is now your machine's ip address. 
+
 # GET Request
 *The GET request is used for getting the must recent sensor data collected in the ZotPonics database*
 Calling `[domain name]/recentsensordata` will return:

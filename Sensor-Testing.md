@@ -3,8 +3,8 @@ This repository gets you started with how to test each sensor.
 - [Lights](#lights)
 - [Pump](#pump)
 - [Servos](#servos-for-the-vent-flaps)
-- [Temperature and Humidity Sensor](temperature-and-humidity-sensor-DHT11)
-- [Ultrasonic Sensor](ultrasonic-sensor)
+- [Temperature and Humidity Sensor](#temperature-and-humidity-sensor-DHT11)
+- [Ultrasonic Sensor](#ultrasonic-sensor)
 # Fans
 Connect the fan wires to the Raspberry Pi:
 - GND -> GND

@@ -1,7 +1,8 @@
 This repository gets you started with how to test each sensor.
 - [Fans](#fans)
 - [Lights](#lights)
-- 
+- [Pump](#pump)
+- [Servos](#servos-for-vent-flaps)
 # Fans
 Connect the fan wires to the Raspberry Pi:
 - GND -> GND

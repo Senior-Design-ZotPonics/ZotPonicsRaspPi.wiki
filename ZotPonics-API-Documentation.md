@@ -1,5 +1,11 @@
-# Setup
+# Pythonanywhere Setup
+[Pythonanywhere](https://www.pythonanywhere.com/) is an online service where users can host a python website quickly. 
+
+
+# Local SQLite Setup
 First, make sure that you set up python flask as seen in the [README file](https://github.com/Senior-Design-ZotPonics/ZotPonicsRaspPi/blob/master/README.md#set-up)
+
+Open up the terminal and make sure you are in the `local_version` folder. Run the command `cd local_version' if you aren't in it.
 
 Then in the terminal, run the `ZotPonics_api.py` file: `python ZotPonics_api.py` or in the Debian environment `python3 ZotPonics_api.py`
 

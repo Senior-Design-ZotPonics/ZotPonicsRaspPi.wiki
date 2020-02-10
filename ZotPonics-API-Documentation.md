@@ -1,3 +1,5 @@
+There are two options for setting up the API in this documentation. Either set up the API using pythonanywhere or using a local SQLite database.
+
 # Pythonanywhere Setup
 [Pythonanywhere](https://www.pythonanywhere.com/) is an online service where users can host a python website quickly. 
 We decided to use this and host it online because it was easy to use and so that our app can access the data from anywhere as long as it was connected to the web. The limitations of using the local SQLite version we created was that, the database could only be access from a device connected to the Local Area network of where the SQLite data base was hosted. 

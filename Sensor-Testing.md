@@ -9,7 +9,7 @@ This repository gets you started with how to test each sensor.
 Connect the fan wires to the Raspberry Pi:
 - GND -> GND
 - Vcc -> 5V
-- Signal -> GPIO 26
+- Signal -> GPIO 6
 
 Run `fanTest.py`
 ```
@@ -31,7 +31,7 @@ python3 lightsTest.py
 Connect the pump to the Raspberry Pi:
 - GND -> GND
 - Vcc -> 5V
-- Signal -> GPIO 6
+- Signal -> GPIO 26
 
 Run `pumpTest.py` 
 ```

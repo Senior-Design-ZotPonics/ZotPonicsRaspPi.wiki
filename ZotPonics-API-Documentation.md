@@ -15,6 +15,16 @@ Here are some basic steps to help you set up hosting the ZotPonics API:
 8. Open the bash console for your environment and run `pip install mysqlclient`
 9. Edit the `.bashrc` profile to include the line: `export TZ="US/Pacific"`. This will edit the timezone to be Pacific Standard Time. 
 
+**Set up the Config File**
+Create a file called `config.json` and write the following:
+```
+{"account": 
+    [{"username":"your_database_username",
+    "password":"your_database_password", 
+    "database":"your_database_name"}]
+}
+```
+
 
 # Local SQLite Setup
 First, make sure that you set up python flask as seen in the [README file](https://github.com/Senior-Design-ZotPonics/ZotPonicsRaspPi/blob/master/README.md#set-up)

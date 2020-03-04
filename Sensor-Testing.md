@@ -37,6 +37,7 @@ Run `pumpTest.py`
 ```
 python3 pumpTest.py
 ```
+For the pump, it needs 12V input at either side of pump with duty cycle from 0% to 100% inclusive and taking integer percentage values. From this, we can check the voltage across the pump is 12V or lower using a multimeter. 
 
 # Servos (for the vent flaps)
 Connect the servos to the Raspberry Pi:

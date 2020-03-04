@@ -48,6 +48,10 @@ Run `servoTest.py`
 python3 servoTest.py
 ```
 
+To test the relays are working, check the voltage flowing through the relay is 12V. 
+
+Since we know the relay is an open switch that means the relay will only pass 12V when it is on. Thus, we are able to test the relays are working by using a  multimeter. 
+
 # Temperature and Humidity Sensor (DHT11)
 Connect the the Temperature and Humidity sensor to the Raspberry Pi:
 - GND -> GND

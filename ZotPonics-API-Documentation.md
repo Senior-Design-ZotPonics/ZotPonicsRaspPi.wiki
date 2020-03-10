@@ -14,6 +14,14 @@ Here are some basic steps to help you set up hosting the ZotPonics API:
 7. Either overwrite the `flask_app.py` file hosted on pythonanywhere with the one we have in this repository or copy-paste the code into the the online editor.
 8. Open the bash console for your environment and run `pip install mysqlclient`
 9. Edit the `.bashrc` profile to include the line: `export TZ="US/Pacific"`. This will edit the timezone to be Pacific Standard Time. 
+10. In the WSGI file, include the following:
+```
+import os
+import time
+
+os.environ["TZ"] = "US/Pacific"
+time.tzset()
+```
 
 **Set up the Config File**
 Create a file called `config.json` and write the following:

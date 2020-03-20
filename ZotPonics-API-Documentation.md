@@ -11,10 +11,15 @@ Here are some basic steps to help you set up hosting the ZotPonics API:
 4. Select "Flask" as your framework
 5. Choose your python version. We used Python version 3.7 at the time of development. No guarantees that our code will be compatible with future python versions.
 6. Create the new Flask Project
-7. Either overwrite the `flask_app.py` file hosted on pythonanywhere with the one we have in this repository or copy-paste the code into the the online editor.
-8. Open the bash console for your environment and run `pip install mysqlclient`
-9. Edit the `.bashrc` profile to include the line: `export TZ="US/Pacific"`. This will edit the timezone to be Pacific Standard Time. 
-10. In the WSGI file, include the following:
+7. Either overwrite the `flask_app.py` file hosted on Python Anywhere with the one we have in this repository or copy-paste the code into the the online editor.
+
+##### Changing the Timezone for Python Anywhere
+*This is how you change the timezone for the bash consoles in Python Anywhere:*
+1. Open the bash console for your environment and run `pip install mysqlclient`
+2.. Edit the `.bashrc` profile to include the line: `export TZ="US/Pacific"`. This will edit the timezone to be Pacific Standard Time. 
+
+*This is how  you change the timezone for the code:*
+1. In the WSGI file, include the following:
 ```
 import os
 import time
@@ -32,7 +37,6 @@ Create a file called `config.json` and write the following:
     "database":"your_database_name"}]
 }
 ```
-
 
 # Local SQLite Setup
 First, make sure that you set up python flask as seen in the [README file](https://github.com/Senior-Design-ZotPonics/ZotPonicsRaspPi/blob/master/README.md#set-up)

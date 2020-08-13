@@ -1,0 +1,1 @@
+![](https://github.com/Senior-Design-ZotPonics/ZotPonicsRaspPi/blob/master/wiki_content/zotponics_file_hiearchy.png)
